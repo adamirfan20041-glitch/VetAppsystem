@@ -1,0 +1,288 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    position: relative;
+    padding-top: 0px;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  background-image: url("../petOwner/bg.png");
+
+    background-size: cover;
+    background-position: center;
+    opacity: 0.5;  
+    z-index: -1;
+}
+
+.navbar {
+    position: fixed; 
+    top: 0;
+    left: 0;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    padding: -100px -100px;
+    position: relative;
+    width: 100%;
+    height: 70px; 
+    background: rgba(255, 255, 255, 0.85); 
+    z-index: 10; 
+}
+
+.nav-links {
+    display: flex;
+    gap: 80px; 
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #e67e22;
+    font-weight: bold;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #d35400; 
+}
+
+
+.home-button {
+    position: absolute;
+    right: 40px;
+    text-decoration: none;
+}
+
+.circle {
+    background-color: #e67e22; 
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.circle i {
+    color: white;
+    font-size: 20px;
+}
+
+
+.login-container {
+    width: 400px;
+    margin-top: 50px; 
+    margin: 100px auto;
+    background: #f5fbfb;
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.welcome-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: -40px;
+}
+
+.welcome {
+    color: #93c47d;  
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.paw {
+    width: 35px;
+    height: auto;
+}
+
+
+.clinic {
+    color: orange;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background: #b6d7a8;
+}
+
+.forgot {
+    font-size: 12px;
+    color: gray;
+    text-decoration: underline;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.btn-login {
+    background: #93c47d;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}
+
+/* ===== REGISTER PAGE ===== */
+
+.register-container {
+    background: transparent;
+    box-shadow: none;
+    width: 700px;
+    margin: 120px auto;
+    text-align: center;
+}
+
+.register-container h2 {
+    color: #6aa84f;
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+
+/* form row: label kiri, input kanan */
+.register-container .form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.register-container label {
+    width: 150px;
+    font-weight: bold;
+    text-align: right;
+    margin-right: 20px;
+}
+
+.register-container input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    background: #b6d7a8;
+}
+
+/* button bawah kanan */
+.register-container button {
+    margin-top: 25px;
+    float: right;
+}
+
+/* ===== FORGOT PASSWORD ===== */
+
+.forgot-container {
+    background: transparent;   /* no white box */
+    width: 600px;
+    margin: 120px 0 0 80px;
+    text-align: left;
+}
+
+.forgot-container h2 {
+    color: #6aa84f; 
+    font-size: 34px; 
+    text-align: left; 
+}
+
+.forgot-container .form-group {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;;
+    gap: 20px;
+}
+
+.forgot-container label {
+    font-weight: bold;
+    min-width: 140px;
+    text-align: left;
+}
+
+.forgot-container input {
+    width: 350px;
+    background: #b6d7a8;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+
+.forgot-container button {
+    margin-top: 25px;
+}
+
+/* ===== RESET PASSWORD ===== */
+
+.reset-container-left {
+    background: transparent;   
+    width: 600px;
+    margin: 140px 0 0 80px;    
+    text-align: left;
+}
+
+.reset-container-left h2 {
+    color: #6aa84f;
+    font-size: 34px;
+    margin-bottom: 25px;
+}
+
+.reset-container-left .form-group {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 18px;
+}
+
+.reset-container-left label {
+    min-width: 160px;
+    font-weight: bold;
+}
+
+.reset-container-left input {
+    width: 350px;
+    background: #b6d7a8;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+
+.reset-container-left button {
+    margin-top: 25px;
+    margin-left: 160px; 
+}
+
+
+
+
+

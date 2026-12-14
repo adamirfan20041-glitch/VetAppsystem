@@ -1,0 +1,465 @@
+
+body {
+    font-family: Segoe UI, sans-serif;
+    margin: 0;
+    background: #f6f6f6;
+}
+
+/* ===== home.jsp ===== */
+/* Clinic Title */
+.clinic-title {
+    margin: 20px 40px;
+    color: #f57c2c;
+}
+
+/* Carousel */
+.hero-carousel {
+    position: relative;
+    height: 360px;
+    width: 90%;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel-slides {
+    display: flex;
+    transition: transform 0.6s ease;
+}
+
+.carousel-slide {
+    min-width: 100%;
+    height: 360px;
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* Arrows */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.8);
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 20px;
+    border-radius: 50%;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* Dots */
+.carousel-dots {
+    position: absolute;
+    bottom: 15px;
+    width: 100%;
+    text-align: center;
+}
+
+.dot {
+    display: inline-block;
+    height: 10px;
+    width: 10px;
+    background: #ccc;
+    border-radius: 50%;
+    margin: 0 5px;
+    cursor: pointer;
+}
+
+.dot.active {
+    background: #f57c2c;
+}
+
+/* Book button */
+.book-section {
+    margin: 40px;
+}
+
+.book-btn {
+    display: inline-block;
+    padding: 20px 35px;
+    font-size: 1.4rem;
+    border-radius: 10px;
+    background: #f57c2c;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* ===== points.jsp ===== */
+/* Membership Points Page */
+.points-page {
+    padding: 40px 80px;
+}
+
+.points-title {
+    color: #f57c2c;
+    font-size: 2rem;
+    margin-bottom: 30px;
+}
+
+.points-layout {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+/* Points Circle */
+.points-circle {
+    width: 220px;
+    height: 220px;
+    background: linear-gradient(135deg, #bde7e2, #a7cde8);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: inset 0 0 0 6px white;
+}
+
+.points-number {
+    font-size: 3.5rem;
+    color: white;
+    font-weight: 800;
+}
+
+.points-label {
+    color: white;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.paw-decor {
+    position: absolute;
+    bottom: 15px;
+    right: 20px;
+    font-size: 2rem;
+    opacity: 0.7;
+}
+
+/* Rewards Panel */
+.rewards-panel {
+    background: #e9eaec;
+    padding: 25px 35px;
+    border-radius: 20px;
+    width: 520px;
+}
+
+.redeem-label {
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #666;
+}
+
+/* Carousel */
+.carousel-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.rewards-carousel {
+    display: flex;
+    gap: 15px;
+    overflow: hidden;
+    width: 460px;
+}
+
+.reward-card {
+    background: #9fb8dd;
+    border-radius: 20px;
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+    color: white;
+}
+
+.reward-card img {
+    height: 80px;
+    margin-bottom: 10px;
+}
+
+.reward-name {
+    font-weight: 600;
+}
+
+.reward-points {
+    font-size: 0.9rem;
+    margin-top: 5px;
+}
+
+/* Arrows */
+.carousel-arrow {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #f57c2c;
+}
+
+
+/* ========== MEMBERSHIP POINTS PAGE STYLES ========== */
+.points-page {
+    padding: 40px 80px;
+    min-height: calc(100vh - 70px);
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.points-title {
+    color: #f57c2c;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+    font-weight: 800;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.points-layout {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* Points Circle */
+.points-circle {
+    width: 280px;
+    height: 280px;
+    background: linear-gradient(135deg, cdffe4, 9abced);
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    box-shadow: inset 0 0 0 8px white, 0 10px 30px rgba(90, 103, 216, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.points-circle:hover {
+    transform: scale(1.02);
+}
+
+.points-number {
+    font-size: 4.5rem;
+    color: white;
+    font-weight: 900;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.points-label {
+    color: white;
+    font-weight: 700;
+    letter-spacing: 3px;
+    font-size: 1.2rem;
+    margin-top: -10px;
+}
+
+.paw-decor {
+    position: absolute;
+    bottom: 25px;
+    right: 30px;
+    font-size: 2.5rem;
+    opacity: 0.8;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Rewards Panel */
+.rewards-panel {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 25px;
+    width: 600px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.redeem-label {
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #f57c2c;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff5e6;
+    padding: 12px 20px;
+    border-radius: 12px;
+    border-left: 5px solid #f57c2c;
+}
+
+/* Enhanced Carousel */
+.carousel-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.rewards-carousel {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    width: 500px;
+    padding: 10px;
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE and Edge */
+}
+
+.rewards-carousel::-webkit-scrollbar {
+    display: none; /* Chrome, Safari, Opera */
+}
+
+.reward-card {
+    background: linear-gradient(135deg, #9fb8dd, #7da0d8);
+    border-radius: 20px;
+    padding: 25px 20px;
+    min-width: 200px;
+    max-width: 200px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 8px 20px rgba(127, 160, 216, 0.3);
+    transition: all 0.3s ease;
+    border: 3px solid transparent;
+}
+
+.reward-card:hover {
+    transform: translateY(-10px);
+    border-color: #f57c2c;
+    box-shadow: 0 15px 30px rgba(127, 160, 216, 0.4);
+}
+
+.reward-card img {
+    height: 100px;
+    margin-bottom: 20px;
+    filter: drop-shadow(3px 3px 5px rgba(0, 0, 0, 0.2));
+    transition: transform 0.3s ease;
+}
+
+.reward-card:hover img {
+    transform: scale(1.1);
+}
+
+.reward-name {
+    font-weight: 700;
+    font-size: 1.2rem;
+    margin-bottom: 8px;
+}
+
+.reward-points {
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    font-weight: 600;
+}
+
+/* Enhanced Arrows */
+.carousel-arrow {
+    background: #f57c2c;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(245, 124, 44, 0.3);
+}
+
+.carousel-arrow:hover {
+    background: #ff9e5c;
+    transform: scale(1.1);
+    box-shadow: 0 6px 15px rgba(245, 124, 44, 0.4);
+}
+
+.carousel-arrow:disabled {
+    background: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* Dots Indicator */
+.carousel-dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ddd;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dot.active {
+    background: #f57c2c;
+    transform: scale(1.2);
+}
+
+.dot:hover {
+    background: #ff9e5c;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1100px) {
+    .points-layout {
+        flex-direction: column;
+        gap: 50px;
+    }
+    
+    .rewards-panel {
+        width: 90%;
+    }
+    
+    .rewards-carousel {
+        width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .points-page {
+        padding: 30px 20px;
+    }
+    
+    
+    .points-circle {
+        width: 220px;
+        height: 220px;
+    }
+    
+    .points-number {
+        font-size: 3.5rem;
+    }
+}
+
+.manage-btn {
+    background:#9fb8dd;
+    color:white;
+    padding:6px 14px;
+    border-radius:12px;
+    text-decoration:none;
+    font-size:0.9rem;
+    font-weight:600;
+}
+

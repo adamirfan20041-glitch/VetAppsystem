@@ -1,0 +1,28 @@
+# Maven & build outputs
+target/
+build/
+dist/
+*.war
+*.jar
+*.ear
+*.class
+
+# NetBeans / IDE local config
+nbproject/private/
+.nb-gradle/
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Local database files & logs
+vetdb/
+derby.log
+*.lck
+*.log
+
+# OS clutter
+.DS_Store
+Thumbs.db
